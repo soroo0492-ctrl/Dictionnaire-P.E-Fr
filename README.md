@@ -1,2 +1,2 @@
 # Dictionnaire-P.E-Fr
-Dictionnaire Pétrole Énergie permettant aux professionnels étudiants et aux de faire leurs recherches
+Dictionnaire de Pétrole et Énergie qui permettra aux étudiants et professionnels de faire leurs recherches 
